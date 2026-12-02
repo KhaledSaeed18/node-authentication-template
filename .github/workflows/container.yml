@@ -102,7 +102,7 @@ jobs:
           TRIVY_SKIP_DB_UPDATE: "true"
 
       - name: Software bill of materials
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: node-auth:ci
           format: spdx-json
